@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.RecipesApp" parent="Theme.MaterialComponents.Light" />
+</resources>
